@@ -1,0 +1,16 @@
+{
+  "from_name": "Yrys",
+  "reply_to": "",
+  "subject_template": "Test",
+  "body_template": "Здравствуйте!\n\nпроверка 1\nче как карма \n\nС уважением,\nYrys\n",
+  "delay_seconds": 3.0,
+  "max_per_run": 80,
+  "state_file": "sent.json",
+  "email_field": "email",
+  "retry_attempts": 3,
+  "retry_delay": 5.0,
+  "auto_save_logs": false,
+  "validate_emails": true,
+  "cc_emails": "",
+  "bcc_emails": ""
+}

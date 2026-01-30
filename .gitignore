@@ -1,0 +1,9 @@
+token.json
+credentials.json
+logs/
+backups/
+__pycache__/
+.venv/
+dist/
+build/
+*.spec
